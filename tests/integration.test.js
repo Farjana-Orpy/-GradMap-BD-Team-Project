@@ -47,7 +47,21 @@ test('research source coverage, degree selection, subject matching, complete per
  r=await call('/api/programmes?country=Germany&limit=100');assert.equal(r.payload.total,624);
  r=await call('/api/programmes?country=USA&limit=100');assert.equal(r.payload.total,1383);
  r=await call('/api/saved',{method:'POST',body:{programId:id}});assert.equal(r.status,200,r.payload.error);
- r=await call('/api/saved');assert.equal(r.payload.programmes.length,1);
+ r=await call('/api/saved',{method:'POST',body:{programId:id}});
+assert.equal(r.status,200);
+r=await call('/api/saved');
+assert.equal(r.payload.programmes.length,1);
+
+r=await call('/api/saved',{method:'POST',body:{programId:'INVALID-PROGRAMME-ID'}});
+assert.equal(r.status,404);
+
+r=await call('/api/saved/'+encodeURIComponent(id),{method:'DELETE'});
+assert.equal(r.status,200);
+r=await call('/api/saved');
+assert.equal(r.payload.programmes.length,0);
+
+r=await call('/api/saved',{method:'POST',body:{programId:id}});
+assert.equal(r.status,200);
  r=await call('/api/applications',{method:'PUT',body:{programId:id,stage:'Preparing documents',notes:'Request official transcripts.'}});assert.equal(r.status,200,r.payload.error);
  r=await call('/api/applications');assert.equal(r.payload.applications[0].stage,'Preparing documents');
  r=await call('/api/tasks');assert.ok(r.payload.tasks.length>0);const task=r.payload.tasks[0];
