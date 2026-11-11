@@ -1,0 +1,1754 @@
+[
+  {
+    "name": "Dan Boneh",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/dan-boneh",
+    "appointments": [
+      "Professor, Computer Science",
+      "Professor, Electrical Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-010",
+      "USA-STANFORD-ENGR-012"
+    ],
+    "keywords": [
+      "cryptography",
+      "computer security",
+      "web security",
+      "mobile security",
+      "cryptanalysis",
+      "zero-knowledge proofs"
+    ],
+    "publications": [
+      "Volatile and Persistent Memory for zkSNARKs via Algebraic Interactive Proofs (2025)",
+      "ExpProof: Operationalizing Explanations for Confidential Models with ZKPs (2025)",
+      "LatticeFold+: Faster, Simpler, Shorter Lattice-Based Folding for Succinct Proof Systems (2025)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Sarah Heilshorn",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/sarah-heilshorn",
+    "appointments": [
+      "Professor, Bioengineering (Stanford faculty profile)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "protein engineering",
+      "tissue engineering",
+      "regenerative medicine",
+      "biomaterials"
+    ],
+    "publications": [
+      "Fabrication of bilayer nerve conduits with sustained drug release using a multi-material, embedded 3D printing strategy (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Susan Athey",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/susan-athey",
+    "appointments": [
+      "Economics of Technology Professor, Graduate School of Business / Stanford faculty"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSB-003",
+      "USA-STANFORD-HS-P011"
+    ],
+    "keywords": [
+      "econometrics",
+      "causal inference",
+      "digital markets",
+      "technology economics",
+      "organizational design",
+      "platforms"
+    ],
+    "publications": [
+      "An empirical framework for testing theories about complementarity in organizational design (2026)",
+      "The Digital Privacy Paradox and Choice Architecture: Evidence from an Experiment in Fintech (2026)",
+      "Triply Robust Panel Estimators (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Guido Imbens",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/guido-imbens",
+    "appointments": [
+      "Stanford professor; teaches ECON and MGTECON econometrics"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSB-003",
+      "USA-STANFORD-HS-P011"
+    ],
+    "keywords": [
+      "econometrics",
+      "causal inference",
+      "experimental design",
+      "synthetic controls",
+      "applied econometrics"
+    ],
+    "publications": [
+      "Whitney Newey's contributions to econometrics (2024)",
+      "Using Wasserstein Generative Adversarial Networks for the design of Monte Carlo simulations (2024)",
+      "Optimal Experimental Design for Staggered Rollouts (2023)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Trithep Devakul",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/trithep-devakul",
+    "appointments": [
+      "Stanford Physics faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P024",
+      "USA-STANFORD-HS-P002"
+    ],
+    "keywords": [
+      "condensed matter theory",
+      "topological phases",
+      "quantum materials",
+      "moiré systems"
+    ],
+    "publications": [
+      "Theory of half-integer fractional quantum spin Hall edges (2025)",
+      "Topological bands and correlated states in helical trilayer graphene (2025)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Jonathan Pritchard",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jonathan-pritchard",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "human genetics",
+      "population genetics",
+      "genomics",
+      "gene-trait associations",
+      "statistical genetics"
+    ],
+    "publications": [
+      "A way to identify the biological basis of gene-trait associations (2026)",
+      "Causal modelling of gene effects from regulators to programs to traits (2025)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Christopher Lowe",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/christopher-lowe",
+    "appointments": [
+      "Stanford Biology faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-012"
+    ],
+    "keywords": [
+      "evolution",
+      "development",
+      "deuterostomes",
+      "evolutionary developmental biology",
+      "marine embryos"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Zinaida Good",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/zinaida-good",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-019"
+    ],
+    "keywords": [
+      "systems immunology",
+      "T cells",
+      "CRISPR screening",
+      "cancer immunology",
+      "single-cell analysis"
+    ],
+    "publications": [
+      "In vivo genome-wide CRISPR screens of human T cells in solid tumours (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Julien Sage",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/julien-sage",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "cancer biology",
+      "cell cycle",
+      "tumor suppressors",
+      "stem cells",
+      "regeneration"
+    ],
+    "publications": [
+      "The FAM53C/DYRK1A axis regulates the G1/S transition of the cell cycle (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "William Greenleaf",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/william-greenleaf",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-014",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "genomics",
+      "single-cell genomics",
+      "chromatin",
+      "multiomics",
+      "regulatory biology"
+    ],
+    "publications": [
+      "Multiomic analysis of familial adenomatous polyposis reveals molecular pathways associated with early tumorigenesis (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "James K. Chen",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/james-chen",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-016",
+      "USA-STANFORD-MEDPHD-017"
+    ],
+    "keywords": [
+      "chemical biology",
+      "kinases",
+      "developmental biology",
+      "cancer biology",
+      "small molecules"
+    ],
+    "publications": [
+      "Macrocyclization of Broad-Spectrum Kinase Inhibitor Bosutinib leads to Potent and Selective Quinoline-based HIPK4 Inhibitor AZ137 (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Michael Bassik",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/michael-bassik",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "functional genomics",
+      "CRISPR screens",
+      "cancer",
+      "genetics",
+      "cell interactions"
+    ],
+    "publications": [
+      "Inter-cellular CRISPR screens reveal regulators of cancer cell phagocytosis"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Margaret T. Fuller",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/margaret-fuller",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-017",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "stem cells",
+      "differentiation",
+      "developmental biology",
+      "chromatin",
+      "cell fate"
+    ],
+    "publications": [
+      "A cell type-specific surveillance complex represses cryptic promoters during differentiation in an adult stem cell lineage (2025)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Peter K. Jackson",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/peter-jackson",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-020"
+    ],
+    "keywords": [
+      "cell cycle",
+      "cancer biology",
+      "microbiology",
+      "cell signaling",
+      "tumor biology"
+    ],
+    "publications": [
+      "The FAM53C/DYRK1A axis regulates the G1/S transition of the cell cycle (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Ansuman Satpathy",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/ansuman-satpathy",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-019"
+    ],
+    "keywords": [
+      "cancer immunology",
+      "T cells",
+      "single-cell genomics",
+      "immune regulation",
+      "chromatin"
+    ],
+    "publications": [
+      "Regulation of immune signal integration and memory by inflammation-induced chromosome conformation"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Le Cong",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/186687",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-011",
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-014",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-016"
+    ],
+    "keywords": [
+      "CRISPR",
+      "genome engineering",
+      "computational biology",
+      "gene editing",
+      "biotechnology"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Victor R. Lee",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/victorlee",
+    "appointments": [
+      "Khosla Family Professor, Graduate School of Education"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSE-012"
+    ],
+    "keywords": [
+      "AI literacy",
+      "data science education",
+      "learning sciences",
+      "learning technologies",
+      "STEM education",
+      "human-computer interaction",
+      "research-practice partnerships"
+    ],
+    "publications": [
+      "Words as Data: Integrating Data Visualizations and English Language Arts for Classrooms with Multilingual Students (2026)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Farzana Tabitha Adjah",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/farzana-adjah",
+    "appointments": [
+      "Assistant Professor, Graduate School of Education"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSE-012"
+    ],
+    "keywords": [
+      "racial stress",
+      "trauma",
+      "youth well-being",
+      "ethnic-racial socialization",
+      "community-based research",
+      "educational equity"
+    ],
+    "publications": [
+      "TRANSFORMing theory to practice: Developing and implementing an anti-racist, community-based racial stress and trauma group intervention for BIPOC youth (2024)"
+    ],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Anne Dekas",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/anne-dekas",
+    "appointments": [
+      "Associate Professor, Earth System Science; by courtesy, Oceans"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-009",
+      "USA-STANFORD-DOERR-014"
+    ],
+    "keywords": [
+      "environmental microbiology",
+      "deep-sea microbial ecology",
+      "marine biogeochemistry"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Kevin Arrigo",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/kevin-arrigo",
+    "appointments": [
+      "Donald and Donald M. Steel Professor of Earth Sciences"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-009",
+      "USA-STANFORD-DOERR-014"
+    ],
+    "keywords": [
+      "ocean biology",
+      "global carbon cycle",
+      "nutrient cycles",
+      "marine biogeochemistry"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27",
+    "country": "USA"
+  },
+  {
+    "name": "Jef Caers",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jef-caers",
+    "appointments": [
+      "Professor of Earth and Planetary Sciences; by courtesy, Geophysics"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-008",
+      "USA-STANFORD-DOERR-013"
+    ],
+    "keywords": [
+      "critical minerals",
+      "geothermal energy",
+      "geostatistics",
+      "uncertainty quantification",
+      "geophysical inversion",
+      "data science for geoscience"
+    ],
+    "publications": [
+      "Resource Expansion with Uncertainty Quantification of Regolith-Hosted REE Deposits Using Radiometric Data (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Amin Saberi",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/amin-saberi",
+    "appointments": [
+      "Professor, Management Science and Engineering",
+      "Professor (by courtesy), Computer Science",
+      "Member, Institute for Computational and Mathematical Engineering (ICME)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-014",
+      "USA-STANFORD-ENGR-020"
+    ],
+    "keywords": [
+      "algorithms",
+      "social networks",
+      "matching",
+      "market design",
+      "optimization"
+    ],
+    "publications": [
+      "Assignment Mechanisms Under Distributional Constraints (2020)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Zhenan Bao",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/zhenan-bao",
+    "appointments": [
+      "Professor, Chemical Engineering",
+      "Professor (by courtesy), Materials Science and Engineering",
+      "Professor (by courtesy), Chemistry",
+      "Professor (by courtesy), Bioengineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-006",
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "wearable electronics",
+      "stretchable electronics",
+      "organic electronics",
+      "semiconducting polymers",
+      "flexible devices",
+      "bioelectronics"
+    ],
+    "publications": [
+      "Intrinsically stretchable and healable semiconducting polymer for organic transistors (2016)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Wei Cai",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/wei-cai",
+    "appointments": [
+      "Professor, Mechanical Engineering",
+      "Professor (by courtesy), Materials Science and Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-018",
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "computational materials",
+      "dislocation dynamics",
+      "mechanical strength",
+      "atomistic simulation",
+      "metal additive manufacturing",
+      "machine learning for materials"
+    ],
+    "publications": [
+      "Why is the strength of an elastomeric polymer network so low (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Mark Brongersma",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/mark-brongersma",
+    "appointments": [
+      "Professor, Materials Science and Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "nanophotonics",
+      "plasmonics",
+      "nanostructured materials",
+      "optoelectronics",
+      "nanoscale light-matter interaction"
+    ],
+    "publications": [
+      "Electrically Controlled Nonlinear Generation of Light with Plasmonics (2011)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Carolyn Bertozzi",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/carolyn-bertozzi",
+    "appointments": [
+      "Professor, Chemistry",
+      "Director, Sarafan ChEM-H"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P004"
+    ],
+    "keywords": [
+      "chemical biology",
+      "glycobiology",
+      "bioorthogonal chemistry",
+      "bioconjugation",
+      "targeted therapeutics",
+      "cancer"
+    ],
+    "publications": [
+      "Membrane curvature regulates the spatial distribution of bulky glycoproteins (2022)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Emmanuel Candès",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/emmanuel-candes",
+    "appointments": [
+      "Professor, Mathematics",
+      "Professor, Statistics",
+      "Member, Institute for Computational and Mathematical Engineering (ICME)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P020",
+      "USA-STANFORD-HS-P030",
+      "USA-STANFORD-ENGR-020"
+    ],
+    "keywords": [
+      "statistics",
+      "mathematical optimization",
+      "computational harmonic analysis",
+      "signal processing",
+      "inverse problems",
+      "scientific computing"
+    ],
+    "publications": [
+      "Model-free selective inference under covariate shift via weighted conformal p-values (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Jeffrey Hancock",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jeffrey-hancock",
+    "appointments": [
+      "Professor, Communication",
+      "Faculty Affiliate, Stanford HAI"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P006"
+    ],
+    "keywords": [
+      "computer-mediated communication",
+      "social media",
+      "misinformation",
+      "deception",
+      "AI-mediated communication",
+      "trust and safety"
+    ],
+    "publications": [
+      "Collaboration, crowdsourcing, and misinformation (2024)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "James Gross",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/james-gross",
+    "appointments": [
+      "Professor, Psychology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P026",
+      "USA-STANFORD-MEDPHD-022"
+    ],
+    "keywords": [
+      "emotion regulation",
+      "affective science",
+      "mental health",
+      "clinical psychology",
+      "neuroscience"
+    ],
+    "publications": [
+      "Emotion Regulation and Mental Disorders: Bridging Affective and Clinical Science (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Wah Chiu",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/wah-chiu",
+    "appointments": [
+      "Professor, Bioengineering",
+      "Professor, Microbiology and Immunology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-024"
+    ],
+    "keywords": [
+      "cryo-electron microscopy",
+      "structural biology",
+      "macromolecular structure",
+      "RNA structure",
+      "biomolecular imaging"
+    ],
+    "publications": [
+      "Complex water networks visualized by cryogenic electron microscopy of RNA (2025)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Lei Xing",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/lei-xing",
+    "appointments": [
+      "Professor of Medical Physics",
+      "Director, Medical Physics Division of Radiation Oncology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-025"
+    ],
+    "keywords": [
+      "medical physics",
+      "artificial intelligence in medicine",
+      "medical imaging",
+      "radiation oncology",
+      "treatment planning",
+      "molecular imaging"
+    ],
+    "publications": [
+      "Neural Representation Learning for Compact and Efficient Modeling of Monte Carlo Phase Space Data (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Michelle Mello",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/michelle-mello",
+    "appointments": [
+      "Professor, Health Policy",
+      "Professor, Stanford Law School"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-027"
+    ],
+    "keywords": [
+      "health policy",
+      "public health law",
+      "biomedical research ethics",
+      "health AI regulation",
+      "medical liability",
+      "health information privacy"
+    ],
+    "publications": [
+      "Roles for AI in Implementation of Medicaid Work Requirements (2026)"
+    ],
+    "reviewed": "2026-09-28",
+    "country": "USA"
+  },
+  {
+    "name": "Elias Stengel-Eskin",
+    "university": "The University of Texas at Austin",
+    "profileUrl": "https://www.cs.utexas.edu/people/faculty-researchers/elias-stengel-eskin",
+    "appointments": [
+      "Assistant Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "UTA-B40-CS-PHD"
+    ],
+    "keywords": [
+      "artificial intelligence",
+      "natural language processing",
+      "machine learning",
+      "AI agents",
+      "multimodal communication",
+      "language grounding"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "David Harwath",
+    "university": "The University of Texas at Austin",
+    "profileUrl": "https://www.cs.utexas.edu/people/faculty-researchers/david-harwath",
+    "appointments": [
+      "Assistant Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "UTA-B40-CS-PHD"
+    ],
+    "keywords": [
+      "speech recognition",
+      "natural language processing",
+      "multimodal machine learning",
+      "computer vision",
+      "spoken language understanding"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "Kristen Grauman",
+    "university": "The University of Texas at Austin",
+    "profileUrl": "https://www.cs.utexas.edu/people/faculty-researchers/kristen-grauman",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "UTA-B40-CS-PHD"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "video understanding",
+      "embodied AI",
+      "multimodal perception"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "Qixing Huang",
+    "university": "The University of Texas at Austin",
+    "profileUrl": "https://www.cs.utexas.edu/people/faculty-researchers/qixing-huang",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "UTA-B40-CS-PHD"
+    ],
+    "keywords": [
+      "computer vision",
+      "computer graphics",
+      "machine learning",
+      "deep learning",
+      "3D geometry"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "Raymond Mooney",
+    "university": "The University of Texas at Austin",
+    "profileUrl": "https://www.cs.utexas.edu/people/faculty-researchers/raymond-mooney",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "UTA-B40-CS-PHD"
+    ],
+    "keywords": [
+      "natural language processing",
+      "machine learning",
+      "information extraction",
+      "language grounding",
+      "recommender systems"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "Kilian Weinberger",
+    "university": "Cornell University",
+    "profileUrl": "https://www.cs.cornell.edu/people/kilian-weinberger",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "GMBD-M120-0566"
+    ],
+    "keywords": [
+      "machine learning",
+      "deep learning",
+      "computer vision",
+      "metric learning",
+      "autonomous vehicles",
+      "natural language processing"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "Vitaly Shmatikov",
+    "university": "Cornell University",
+    "profileUrl": "https://www.cs.cornell.edu/people/vitaly-shmatikov",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "GMBD-M120-0566"
+    ],
+    "keywords": [
+      "computer security",
+      "digital privacy",
+      "machine learning security",
+      "cybersecurity",
+      "network security"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "USA"
+  },
+  {
+    "name": "N. Asokan",
+    "university": "University of Waterloo",
+    "profileUrl": "https://cs.uwaterloo.ca/about/people/nasokan",
+    "appointments": [
+      "University Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "systems security",
+      "applied cryptography",
+      "machine learning privacy",
+      "platform security",
+      "cybersecurity"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Florian Kerschbaum",
+    "university": "University of Waterloo",
+    "profileUrl": "https://uwaterloo.ca/computer-science/contacts/florian-kerschbaum",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "data security",
+      "applied cryptography",
+      "differential privacy",
+      "secure computation",
+      "machine learning privacy"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Xi He",
+    "university": "University of Waterloo",
+    "profileUrl": "https://uwaterloo.ca/computer-science/about/people/xihe",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "data privacy",
+      "machine learning privacy",
+      "big data security",
+      "data science",
+      "differential privacy"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Gautam Kamath",
+    "university": "University of Waterloo",
+    "profileUrl": "https://uwaterloo.ca/computer-science/about/people/gckamath",
+    "appointments": [
+      "Assistant Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "differential privacy",
+      "machine learning",
+      "statistics",
+      "algorithms",
+      "robustness"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Shai Ben-David",
+    "university": "University of Waterloo",
+    "profileUrl": "https://uwaterloo.ca/computer-science/contacts/shai-ben-david",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "machine learning theory",
+      "unsupervised learning",
+      "domain adaptation",
+      "fairness in machine learning",
+      "clustering"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Xinyue Shen",
+    "university": "University of Waterloo",
+    "profileUrl": "https://uwaterloo.ca/computer-science/contacts/xinyue-shen",
+    "appointments": [
+      "Assistant Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "WAT-006"
+    ],
+    "keywords": [
+      "trustworthy AI",
+      "large language models",
+      "AI safety",
+      "AI agent security",
+      "computational social science"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Siva Reddy",
+    "university": "McGill University",
+    "profileUrl": "https://www.mcgill.ca/newsroom/siva-reddy",
+    "appointments": [
+      "Faculty, Computer Science and Linguistics"
+    ],
+    "programmeIds": [
+      "MCG-CS-PHD"
+    ],
+    "keywords": [
+      "natural language processing",
+      "large language models",
+      "machine learning",
+      "language grounding",
+      "AI safety"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "David Rolnick",
+    "university": "McGill University",
+    "profileUrl": "https://www.mcgill.ca/newsroom/david-rolnick",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "MCG-CS-PHD"
+    ],
+    "keywords": [
+      "machine learning",
+      "deep learning theory",
+      "climate change AI",
+      "neural networks",
+      "climate informatics"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Jackie Chi Kit Cheung",
+    "university": "McGill University",
+    "profileUrl": "https://cs.mcgill.ca/~jcheung/",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "MCG-CS-PHD"
+    ],
+    "keywords": [
+      "natural language processing",
+      "text summarization",
+      "computational semantics",
+      "language generation",
+      "commonsense reasoning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "David Adelani",
+    "university": "McGill University",
+    "profileUrl": "https://www.cs.mcgill.ca/people/faculty/",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "MCG-CS-PHD"
+    ],
+    "keywords": [
+      "natural language processing",
+      "machine learning",
+      "speech processing",
+      "multilingual NLP"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Martin Robillard",
+    "university": "McGill University",
+    "profileUrl": "https://www.cs.mcgill.ca/people/faculty/",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "MCG-CS-PHD"
+    ],
+    "keywords": [
+      "software engineering",
+      "software development",
+      "software design"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Zhijing Jin",
+    "university": "University of Toronto",
+    "profileUrl": "https://www.artsci.utoronto.ca/about/glance/new-faculty/2025-26/zhijing-jin",
+    "appointments": [
+      "Assistant Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd"
+    ],
+    "keywords": [
+      "natural language processing",
+      "large language models",
+      "AI safety",
+      "causal reasoning",
+      "multi-agent AI"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Florian Shkurti",
+    "university": "University of Toronto",
+    "profileUrl": "https://www.cs.toronto.edu/~florian/",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd"
+    ],
+    "keywords": [
+      "robotics",
+      "robot learning",
+      "computer vision",
+      "machine learning",
+      "deep learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Syed Ishtiaque Ahmed",
+    "university": "University of Toronto",
+    "profileUrl": "https://ischool.utoronto.ca/faculty-profile/ahmed-ishtiaque/",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd",
+      "utoronto-information-phd-2027"
+    ],
+    "keywords": [
+      "human computer interaction",
+      "human-centered AI",
+      "responsible AI",
+      "social computing"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Sanja Fidler",
+    "university": "University of Toronto",
+    "profileUrl": "https://web.cs.toronto.edu/people/faculty-directory",
+    "appointments": [
+      "Faculty, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "artificial intelligence"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "David Duvenaud",
+    "university": "University of Toronto",
+    "profileUrl": "https://web.cs.toronto.edu/people/faculty-directory",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd"
+    ],
+    "keywords": [
+      "machine learning",
+      "probabilistic models",
+      "neural networks"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Roger Grosse",
+    "university": "University of Toronto",
+    "profileUrl": "https://web.cs.toronto.edu/people/faculty-directory",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "utoronto-cs-phd"
+    ],
+    "keywords": [
+      "machine learning",
+      "computer vision",
+      "probabilistic modeling",
+      "deep learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Research alignment only; see official admissions and faculty pages",
+    "country": "Canada"
+  },
+  {
+    "name": "Jürgen Gall",
+    "university": "University of Bonn",
+    "profileUrl": "https://pages.iai.uni-bonn.de/gall_juergen/",
+    "appointments": [
+      "Professor of Computer Vision"
+    ],
+    "programmeIds": [
+      "BONN-D-004"
+    ],
+    "keywords": [
+      "computer vision",
+      "video understanding",
+      "human pose estimation",
+      "deep learning",
+      "action recognition"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Lucie Flek",
+    "university": "University of Bonn",
+    "profileUrl": "https://www.informatik.uni-bonn.de/en/research/research",
+    "appointments": [
+      "Professor, Language Technologies"
+    ],
+    "programmeIds": [
+      "BONN-D-004"
+    ],
+    "keywords": [
+      "natural language processing",
+      "language technologies",
+      "data science",
+      "machine learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Holger H. Hoos",
+    "university": "RWTH Aachen University",
+    "profileUrl": "https://www.aim.rwth-aachen.de/",
+    "appointments": [
+      "Professor, Chair of Artificial Intelligence Methodology"
+    ],
+    "programmeIds": [
+      "RWTH-D-INDIVIDUAL"
+    ],
+    "keywords": [
+      "artificial intelligence",
+      "automated machine learning",
+      "AI methodology",
+      "machine learning",
+      "optimization"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Ralf Schlüter",
+    "university": "RWTH Aachen University",
+    "profileUrl": "https://www-i6.informatik.rwth-aachen.de/",
+    "appointments": [
+      "Research Group Head, Machine Learning and Human Language Technology"
+    ],
+    "programmeIds": [
+      "RWTH-D-INDIVIDUAL"
+    ],
+    "keywords": [
+      "machine learning",
+      "human language technology",
+      "speech recognition",
+      "natural language processing"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Roberto Calandra",
+    "university": "TU Dresden",
+    "profileUrl": "https://tu-dresden.de/ing/informatik/die-fakultaet/institute-und-professuren-1?set_language=en",
+    "appointments": [
+      "Professor, Machine Learning for Robotics"
+    ],
+    "programmeIds": [
+      "TUD-I-001"
+    ],
+    "keywords": [
+      "machine learning",
+      "reinforcement learning",
+      "robotics",
+      "tactile sensing"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Björn Andres",
+    "university": "TU Dresden",
+    "profileUrl": "https://tu-dresden.de/ing/informatik/die-fakultaet/institute-und-professuren-1?set_language=en",
+    "appointments": [
+      "Professor, Machine Learning for Computer Vision"
+    ],
+    "programmeIds": [
+      "TUD-I-001"
+    ],
+    "keywords": [
+      "machine learning",
+      "computer vision",
+      "clustering",
+      "graphical models",
+      "image segmentation"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Chris Biemann",
+    "university": "University of Hamburg",
+    "profileUrl": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/people/chris-biemann.html",
+    "appointments": [
+      "Professor, Language Technology"
+    ],
+    "programmeIds": [
+      "UHH-D-INDIVIDUAL"
+    ],
+    "keywords": [
+      "natural language processing",
+      "statistical semantics",
+      "unsupervised learning",
+      "cognitive computing"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Fabian Sinz",
+    "university": "University of Göttingen",
+    "profileUrl": "https://uni-goettingen.de/en/644835.html",
+    "appointments": [
+      "Professor, Machine Learning"
+    ],
+    "programmeIds": [
+      "GOE-GAUSS-12",
+      "GOE-GAUSS-13"
+    ],
+    "keywords": [
+      "machine learning",
+      "deep learning",
+      "computer vision",
+      "computational neuroscience",
+      "probabilistic models"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "Lisa Beinborn",
+    "university": "University of Göttingen",
+    "profileUrl": "https://www.uni-goettingen.de/en/706135.html",
+    "appointments": [
+      "Professor, Human-Centered Data Science"
+    ],
+    "programmeIds": [
+      "GOE-GAUSS-12",
+      "GOE-GAUSS-13"
+    ],
+    "keywords": [
+      "natural language processing",
+      "human centered data science",
+      "artificial intelligence"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Germany"
+  },
+  {
+    "name": "David Alvarez-Melis",
+    "university": "Harvard University",
+    "profileUrl": "https://kempnerinstitute.harvard.edu/people/our-people/david-alvarez-melis/",
+    "appointments": [
+      "Assistant Professor of Computer Science"
+    ],
+    "programmeIds": [
+      "V139-0181"
+    ],
+    "keywords": [
+      "machine learning",
+      "artificial intelligence",
+      "deep learning",
+      "optimal transport",
+      "multimodal machine learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Finale Doshi-Velez",
+    "university": "Harvard University",
+    "profileUrl": "https://charm.seas.harvard.edu/",
+    "appointments": [
+      "Professor of Computer Science"
+    ],
+    "programmeIds": [
+      "V139-0181"
+    ],
+    "keywords": [
+      "machine learning",
+      "reinforcement learning",
+      "responsible AI",
+      "decision making",
+      "AI in medicine"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Krzysztof Gajos",
+    "university": "Harvard University",
+    "profileUrl": "https://charm.seas.harvard.edu/",
+    "appointments": [
+      "Professor of Computer Science"
+    ],
+    "programmeIds": [
+      "V139-0181"
+    ],
+    "keywords": [
+      "human computer interaction",
+      "accessible computing",
+      "interactive systems",
+      "human centered AI"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Carl Vondrick",
+    "university": "Columbia University",
+    "profileUrl": "https://www.cs.columbia.edu/~vondrick/",
+    "appointments": [
+      "Associate Professor of Computer Science"
+    ],
+    "programmeIds": [
+      "USA-COLUMBIA-0149"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "robotics",
+      "video understanding",
+      "multimodal learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Baishakhi Ray",
+    "university": "Columbia University",
+    "profileUrl": "https://www.cs.columbia.edu/people/faculty/",
+    "appointments": [
+      "Associate Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "USA-COLUMBIA-0149"
+    ],
+    "keywords": [
+      "software engineering",
+      "software testing",
+      "program analysis",
+      "AI assisted software engineering"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Shree K. Nayar",
+    "university": "Columbia University",
+    "profileUrl": "https://www.cs.columbia.edu/people/faculty/",
+    "appointments": [
+      "Professor, Computer Science"
+    ],
+    "programmeIds": [
+      "USA-COLUMBIA-0149"
+    ],
+    "keywords": [
+      "computer vision",
+      "computer graphics",
+      "robotics",
+      "human computer interaction"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "USA"
+  },
+  {
+    "name": "Ke Li",
+    "university": "Simon Fraser University",
+    "profileUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/keli.html",
+    "appointments": [
+      "Associate Professor, Computing Science"
+    ],
+    "programmeIds": [
+      "sfu-computing-science-phd"
+    ],
+    "keywords": [
+      "machine learning",
+      "deep learning",
+      "generative models",
+      "computer vision",
+      "reinforcement learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Canada"
+  },
+  {
+    "name": "Hang Ma",
+    "university": "Simon Fraser University",
+    "profileUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/hangma.html",
+    "appointments": [
+      "Associate Professor, Computing Science"
+    ],
+    "programmeIds": [
+      "sfu-computing-science-phd"
+    ],
+    "keywords": [
+      "artificial intelligence",
+      "robotics",
+      "multi-agent systems",
+      "machine learning"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Canada"
+  },
+  {
+    "name": "Sharan Vaswani",
+    "university": "Simon Fraser University",
+    "profileUrl": "https://www.sfu.ca/fas/computing/people/faculty/faculty-members/sharan_vaswani.html",
+    "appointments": [
+      "Assistant Professor, Computing Science"
+    ],
+    "programmeIds": [
+      "sfu-computing-science-phd"
+    ],
+    "keywords": [
+      "reinforcement learning",
+      "machine learning",
+      "optimization"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Canada"
+  },
+  {
+    "name": "Shahab Asoodeh",
+    "university": "McMaster University",
+    "profileUrl": "https://www.eng.mcmaster.ca/cas/faculty/dr-shahab-asoodeh/",
+    "appointments": [
+      "Assistant Professor, Computing and Software"
+    ],
+    "programmeIds": [
+      "mcmaster-computer-science-phd"
+    ],
+    "keywords": [
+      "machine learning",
+      "data privacy",
+      "algorithmic fairness",
+      "information theory",
+      "trustworthy AI"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Canada"
+  },
+  {
+    "name": "Sivan Sabato",
+    "university": "McMaster University",
+    "profileUrl": "https://www.eng.mcmaster.ca/cas/faculty/dr-sivan-sabato/",
+    "appointments": [
+      "Associate Professor, Computing and Software"
+    ],
+    "programmeIds": [
+      "mcmaster-computer-science-phd"
+    ],
+    "keywords": [
+      "machine learning theory",
+      "interactive machine learning",
+      "active learning",
+      "algorithmic fairness"
+    ],
+    "reviewed": "2026-11-07",
+    "sourceKind": "official-university-profile",
+    "coverageNote": "Related PhD research route; actual eligibility and supervisor status set by the university",
+    "country": "Canada"
+  }
+]

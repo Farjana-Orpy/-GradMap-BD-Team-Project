@@ -1,0 +1,56 @@
+{
+  "snapshot": "2026-10-31",
+  "records": 2007,
+  "universities": {
+    "University of Bonn": 151,
+    "University of Göttingen": 143,
+    "RWTH Aachen University": 99,
+    "TU Dresden": 97,
+    "University of Hamburg": 134,
+    "Columbia University": 539,
+    "Stanford University": 156,
+    "Harvard University": 172,
+    "The University of Texas at Austin": 302,
+    "Cornell University": 214
+  },
+  "levels": {
+    "PhD": 618,
+    "Master's": 1389
+  },
+  "withRequirements": 2007,
+  "withOfficialLinks": 2007,
+  "withDatedMilestones": 808,
+  "archiveInputs": {
+    "germany": {
+      "archive": "GradMap_BD_GERMANY_5_UNIVERSITIES_ALL_COLLECTED_DATA_FULL_HISTORY_2026-10-31.zip",
+      "member": "01_LATEST_V8/GradMap_Germany_2026-10-31_v8_624_APPLICANT_REQUIREMENTS_WITH_OFFICIAL_GAP_PATCHES.json",
+      "sha256": "f47987b6b9f7d8d6218497034a143e5c6e91503159cb45362f64145641cf5058"
+    },
+    "columbia": {
+      "archive": "Columbia_Research(1).zip",
+      "member": "MASTER_DATABASE_ALL_539_RECORDS.json",
+      "sha256": "eaad9200d988360de88946075726498d9953e89f27f66fc5e9882585e8a2549b"
+    },
+    "stanford": {
+      "archive": "GradMap_Stanford_ALL_RESEARCH_PORTABLE_2026-10-30.zip",
+      "member": "01_CURRENT/GradMap_Stanford_2027_Working_v3.5_2026-10-30.json",
+      "sha256": "c778f99efab6c08348809cc00cee7d2f944e1537f62abb128a60c860879ab4f1"
+    },
+    "harvard": {
+      "archive": "Harvard_GradMap_BD_ALL_Official_Requirements_Portable_2026-10-30.zip",
+      "member": "Harvard_GradMap_BD_Portable_Requirements_2026-10-30/data/harvard_all_172_programme_requirements.json",
+      "sha256": "98ea098e65d6ed87e0252fc5dbfcfca30647a67532a29eebccbc67c354d7a76a"
+    },
+    "uta": {
+      "archive": "GradMap_UT_Austin_ALL_Research_Portable_Through_Batch73_2026-10-30.zip",
+      "member": "UT_AUSTIN_MASTER_DATABASE_LATEST_302.json",
+      "sha256": "a9c0c5c0b33bea33d30df8f71d4bce807dc376a7ea4caf5956227cc97d89ece4"
+    },
+    "cornell": {
+      "archive": "Cornell_GradMap_COMPLETE_ALL_DATA_ALL_VERIFICATIONS_PORTABLE_2026-10-31.zip",
+      "member": "01_OPEN_FIRST/ALL_214_COMPLETE_RECORDS_WITH_EARLIER_RESEARCH_AUDITS_AND_CORRECTIONS.json",
+      "sha256": "32470f72bb6debc45bc9ab6045c478f650bfb7029880f62e863ac8bed882316e"
+    }
+  },
+  "researchLimit": "This archive is a projection of saved studies, not an independently exhaustive re-verification of all currently offered degrees or application cycles."
+}

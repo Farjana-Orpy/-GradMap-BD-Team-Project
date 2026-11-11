@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#f6f2fc"><meta name="description" content="GradMap BD – research-backed Master's and PhD programme discovery, admission preparation, and deadline planning.">
+ <title>GradMap BD V4.3 | Graduate Study Mentor</title>
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v=4.3.0">
+</head><body>
+ <div class="shell">
+  <aside class="sidebar" id="sidebar">
+   <a class="brand" href="#dashboard" aria-label="GradMap BD home"><span class="brand-symbol">✦</span><span>gradmap<span class="brand-dot">.</span><small>BD · Graduate compass</small></span></a>
+   <div class="nav-label">DISCOVER</div>
+   <nav id="mainnav" aria-label="Main navigation">
+    <a href="#dashboard" data-page="dashboard"><span>◫</span> Dashboard</a>
+    <a href="#programmes" data-page="programmes"><span>⊞</span> Explore programmes</a>
+    <a href="#universities" data-page="universities"><span>▥</span> Universities</a>
+    <a href="#matching" data-page="matching"><span>✧</span> My matches</a>
+    <a href="#saved" data-page="saved"><span>♡</span> Saved programmes</a>
+    <a href="#compare" data-page="compare"><span>⇄</span> Compare options</a>
+   </nav>
+   <div class="nav-label">YOUR ADMISSIONS</div>
+   <nav id="plannav" aria-label="Admissions navigation">
+    <a href="#guide" data-page="guide"><span>☷</span> What am I missing?</a>
+    <a href="#supervisors" data-page="supervisors"><span>◎</span> Supervisor matching</a>
+    <a href="#roadmap" data-page="roadmap"><span>✓</span> My roadmap</a>
+    <a href="#applications" data-page="applications"><span>▤</span> Applications</a>
+    <a href="#deadlines" data-page="deadlines"><span>▦</span> Deadlines</a>
+   </nav>
+   <div class="sidebar-bottom">
+    <a href="#settings" data-page="settings">⚙ &nbsp;Account settings</a>
+    <a href="#sources" data-page="sources">ⓘ &nbsp;Data & official sources</a>
+    <a href="#admin" id="admin-link" data-page="admin" hidden>♧ &nbsp;Admin data importer</a>
+    <button id="sidebar-account" class="user-tile" data-action="account"><span class="avatar">G</span><span class="avatar-copy"><b>My profile</b><small>Set up your study journey</small></span><span>›</span></button>
+   </div>
+  </aside>
+  <div class="app-area">
+   <header class="topbar"><button class="back-button" id="topbar-back" data-action="back-site" aria-label="Go to previous page" title="Back" hidden>←</button><button class="menu-toggle" data-action="menu" aria-label="Open menu">☰</button><div class="crumb" id="crumb">Your graduate journey</div><div class="top-actions"><span id="top-welcome" class="top-welcome"></span><button class="top-search" data-action="go-search" aria-label="Search programmes">⌕ <span>Search programmes</span></button><button class="icon-button notification-button" data-action="notifications" title="Reminders" aria-label="Notifications">♧ <i id="notification-dot"></i></button><button class="top-profile" data-action="account" title="Profile"><span id="top-avatar">G</span></button></div></header>
+   <main id="content" tabindex="-1"><div class="loading-page"><span class="spinner"></span> Loading your GradMap workspace…</div></main>
+   <footer class="footer">GradMap BD · Research-backed guidance for postgraduate study · <a href="#sources">Official sources & methodology</a></footer>
+  </div>
+ </div>
+ <div id="overlay" class="overlay" hidden></div><div id="dialog-root"></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
+ <script src="/app.js?v=4.6.0-profile-save-fixed" defer></script>
+</body></html>

@@ -1,0 +1,771 @@
+[
+  {
+    "name": "Dan Boneh",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/dan-boneh",
+    "appointments": [
+      "Professor, Computer Science",
+      "Professor, Electrical Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-010",
+      "USA-STANFORD-ENGR-012"
+    ],
+    "keywords": [
+      "cryptography",
+      "computer security",
+      "web security",
+      "mobile security",
+      "cryptanalysis",
+      "zero-knowledge proofs"
+    ],
+    "publications": [
+      "Volatile and Persistent Memory for zkSNARKs via Algebraic Interactive Proofs (2025)",
+      "ExpProof: Operationalizing Explanations for Confidential Models with ZKPs (2025)",
+      "LatticeFold+: Faster, Simpler, Shorter Lattice-Based Folding for Succinct Proof Systems (2025)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Sarah Heilshorn",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/sarah-heilshorn",
+    "appointments": [
+      "Professor, Bioengineering (Stanford faculty profile)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "protein engineering",
+      "tissue engineering",
+      "regenerative medicine",
+      "biomaterials"
+    ],
+    "publications": [
+      "Fabrication of bilayer nerve conduits with sustained drug release using a multi-material, embedded 3D printing strategy (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Susan Athey",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/susan-athey",
+    "appointments": [
+      "Economics of Technology Professor, Graduate School of Business / Stanford faculty"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSB-003",
+      "USA-STANFORD-HS-P011"
+    ],
+    "keywords": [
+      "econometrics",
+      "causal inference",
+      "digital markets",
+      "technology economics",
+      "organizational design",
+      "platforms"
+    ],
+    "publications": [
+      "An empirical framework for testing theories about complementarity in organizational design (2026)",
+      "The Digital Privacy Paradox and Choice Architecture: Evidence from an Experiment in Fintech (2026)",
+      "Triply Robust Panel Estimators (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Guido Imbens",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/guido-imbens",
+    "appointments": [
+      "Stanford professor; teaches ECON and MGTECON econometrics"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSB-003",
+      "USA-STANFORD-HS-P011"
+    ],
+    "keywords": [
+      "econometrics",
+      "causal inference",
+      "experimental design",
+      "synthetic controls",
+      "applied econometrics"
+    ],
+    "publications": [
+      "Whitney Newey's contributions to econometrics (2024)",
+      "Using Wasserstein Generative Adversarial Networks for the design of Monte Carlo simulations (2024)",
+      "Optimal Experimental Design for Staggered Rollouts (2023)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Trithep Devakul",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/trithep-devakul",
+    "appointments": [
+      "Stanford Physics faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P024",
+      "USA-STANFORD-HS-P002"
+    ],
+    "keywords": [
+      "condensed matter theory",
+      "topological phases",
+      "quantum materials",
+      "moiré systems"
+    ],
+    "publications": [
+      "Theory of half-integer fractional quantum spin Hall edges (2025)",
+      "Topological bands and correlated states in helical trilayer graphene (2025)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Jonathan Pritchard",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jonathan-pritchard",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "human genetics",
+      "population genetics",
+      "genomics",
+      "gene-trait associations",
+      "statistical genetics"
+    ],
+    "publications": [
+      "A way to identify the biological basis of gene-trait associations (2026)",
+      "Causal modelling of gene effects from regulators to programs to traits (2025)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Christopher Lowe",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/christopher-lowe",
+    "appointments": [
+      "Stanford Biology faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-012"
+    ],
+    "keywords": [
+      "evolution",
+      "development",
+      "deuterostomes",
+      "evolutionary developmental biology",
+      "marine embryos"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Zinaida Good",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/zinaida-good",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-019"
+    ],
+    "keywords": [
+      "systems immunology",
+      "T cells",
+      "CRISPR screening",
+      "cancer immunology",
+      "single-cell analysis"
+    ],
+    "publications": [
+      "In vivo genome-wide CRISPR screens of human T cells in solid tumours (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Julien Sage",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/julien-sage",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "cancer biology",
+      "cell cycle",
+      "tumor suppressors",
+      "stem cells",
+      "regeneration"
+    ],
+    "publications": [
+      "The FAM53C/DYRK1A axis regulates the G1/S transition of the cell cycle (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "William Greenleaf",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/william-greenleaf",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-014",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "genomics",
+      "single-cell genomics",
+      "chromatin",
+      "multiomics",
+      "regulatory biology"
+    ],
+    "publications": [
+      "Multiomic analysis of familial adenomatous polyposis reveals molecular pathways associated with early tumorigenesis (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "James K. Chen",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/james-chen",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-016",
+      "USA-STANFORD-MEDPHD-017"
+    ],
+    "keywords": [
+      "chemical biology",
+      "kinases",
+      "developmental biology",
+      "cancer biology",
+      "small molecules"
+    ],
+    "publications": [
+      "Macrocyclization of Broad-Spectrum Kinase Inhibitor Bosutinib leads to Potent and Selective Quinoline-based HIPK4 Inhibitor AZ137 (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Michael Bassik",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/michael-bassik",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-018"
+    ],
+    "keywords": [
+      "functional genomics",
+      "CRISPR screens",
+      "cancer",
+      "genetics",
+      "cell interactions"
+    ],
+    "publications": [
+      "Inter-cellular CRISPR screens reveal regulators of cancer cell phagocytosis"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Margaret T. Fuller",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/margaret-fuller",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-017",
+      "USA-STANFORD-MEDPHD-018",
+      "USA-STANFORD-MEDPHD-023"
+    ],
+    "keywords": [
+      "stem cells",
+      "differentiation",
+      "developmental biology",
+      "chromatin",
+      "cell fate"
+    ],
+    "publications": [
+      "A cell type-specific surveillance complex represses cryptic promoters during differentiation in an adult stem cell lineage (2025)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Peter K. Jackson",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/peter-jackson",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-020"
+    ],
+    "keywords": [
+      "cell cycle",
+      "cancer biology",
+      "microbiology",
+      "cell signaling",
+      "tumor biology"
+    ],
+    "publications": [
+      "The FAM53C/DYRK1A axis regulates the G1/S transition of the cell cycle (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Ansuman Satpathy",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/ansuman-satpathy",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-019"
+    ],
+    "keywords": [
+      "cancer immunology",
+      "T cells",
+      "single-cell genomics",
+      "immune regulation",
+      "chromatin"
+    ],
+    "publications": [
+      "Regulation of immune signal integration and memory by inflammation-induced chromosome conformation"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Le Cong",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/186687",
+    "appointments": [
+      "Stanford faculty profile"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-011",
+      "USA-STANFORD-ENGR-004",
+      "USA-STANFORD-MEDPHD-012",
+      "USA-STANFORD-MEDPHD-013",
+      "USA-STANFORD-MEDPHD-014",
+      "USA-STANFORD-MEDPHD-015",
+      "USA-STANFORD-MEDPHD-016"
+    ],
+    "keywords": [
+      "CRISPR",
+      "genome engineering",
+      "computational biology",
+      "gene editing",
+      "biotechnology"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Victor R. Lee",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/victorlee",
+    "appointments": [
+      "Khosla Family Professor, Graduate School of Education"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSE-012"
+    ],
+    "keywords": [
+      "AI literacy",
+      "data science education",
+      "learning sciences",
+      "learning technologies",
+      "STEM education",
+      "human-computer interaction",
+      "research-practice partnerships"
+    ],
+    "publications": [
+      "Words as Data: Integrating Data Visualizations and English Language Arts for Classrooms with Multilingual Students (2026)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Farzana Tabitha Adjah",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/farzana-adjah",
+    "appointments": [
+      "Assistant Professor, Graduate School of Education"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-GSE-012"
+    ],
+    "keywords": [
+      "racial stress",
+      "trauma",
+      "youth well-being",
+      "ethnic-racial socialization",
+      "community-based research",
+      "educational equity"
+    ],
+    "publications": [
+      "TRANSFORMing theory to practice: Developing and implementing an anti-racist, community-based racial stress and trauma group intervention for BIPOC youth (2024)"
+    ],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Anne Dekas",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/anne-dekas",
+    "appointments": [
+      "Associate Professor, Earth System Science; by courtesy, Oceans"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-009",
+      "USA-STANFORD-DOERR-014"
+    ],
+    "keywords": [
+      "environmental microbiology",
+      "deep-sea microbial ecology",
+      "marine biogeochemistry"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Kevin Arrigo",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/kevin-arrigo",
+    "appointments": [
+      "Donald and Donald M. Steel Professor of Earth Sciences"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-009",
+      "USA-STANFORD-DOERR-014"
+    ],
+    "keywords": [
+      "ocean biology",
+      "global carbon cycle",
+      "nutrient cycles",
+      "marine biogeochemistry"
+    ],
+    "publications": [],
+    "reviewed": "2026-09-27"
+  },
+  {
+    "name": "Jef Caers",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jef-caers",
+    "appointments": [
+      "Professor of Earth and Planetary Sciences; by courtesy, Geophysics"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-DOERR-008",
+      "USA-STANFORD-DOERR-013"
+    ],
+    "keywords": [
+      "critical minerals",
+      "geothermal energy",
+      "geostatistics",
+      "uncertainty quantification",
+      "geophysical inversion",
+      "data science for geoscience"
+    ],
+    "publications": [
+      "Resource Expansion with Uncertainty Quantification of Regolith-Hosted REE Deposits Using Radiometric Data (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Amin Saberi",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/amin-saberi",
+    "appointments": [
+      "Professor, Management Science and Engineering",
+      "Professor (by courtesy), Computer Science",
+      "Member, Institute for Computational and Mathematical Engineering (ICME)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-014",
+      "USA-STANFORD-ENGR-020"
+    ],
+    "keywords": [
+      "algorithms",
+      "social networks",
+      "matching",
+      "market design",
+      "optimization"
+    ],
+    "publications": [
+      "Assignment Mechanisms Under Distributional Constraints (2020)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Zhenan Bao",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/zhenan-bao",
+    "appointments": [
+      "Professor, Chemical Engineering",
+      "Professor (by courtesy), Materials Science and Engineering",
+      "Professor (by courtesy), Chemistry",
+      "Professor (by courtesy), Bioengineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-006",
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "wearable electronics",
+      "stretchable electronics",
+      "organic electronics",
+      "semiconducting polymers",
+      "flexible devices",
+      "bioelectronics"
+    ],
+    "publications": [
+      "Intrinsically stretchable and healable semiconducting polymer for organic transistors (2016)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Wei Cai",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/wei-cai",
+    "appointments": [
+      "Professor, Mechanical Engineering",
+      "Professor (by courtesy), Materials Science and Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-018",
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "computational materials",
+      "dislocation dynamics",
+      "mechanical strength",
+      "atomistic simulation",
+      "metal additive manufacturing",
+      "machine learning for materials"
+    ],
+    "publications": [
+      "Why is the strength of an elastomeric polymer network so low (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Mark Brongersma",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/mark-brongersma",
+    "appointments": [
+      "Professor, Materials Science and Engineering"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-ENGR-016"
+    ],
+    "keywords": [
+      "nanophotonics",
+      "plasmonics",
+      "nanostructured materials",
+      "optoelectronics",
+      "nanoscale light-matter interaction"
+    ],
+    "publications": [
+      "Electrically Controlled Nonlinear Generation of Light with Plasmonics (2011)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Carolyn Bertozzi",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/carolyn-bertozzi",
+    "appointments": [
+      "Professor, Chemistry",
+      "Director, Sarafan ChEM-H"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P004"
+    ],
+    "keywords": [
+      "chemical biology",
+      "glycobiology",
+      "bioorthogonal chemistry",
+      "bioconjugation",
+      "targeted therapeutics",
+      "cancer"
+    ],
+    "publications": [
+      "Membrane curvature regulates the spatial distribution of bulky glycoproteins (2022)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Emmanuel Candès",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/emmanuel-candes",
+    "appointments": [
+      "Professor, Mathematics",
+      "Professor, Statistics",
+      "Member, Institute for Computational and Mathematical Engineering (ICME)"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P020",
+      "USA-STANFORD-HS-P030",
+      "USA-STANFORD-ENGR-020"
+    ],
+    "keywords": [
+      "statistics",
+      "mathematical optimization",
+      "computational harmonic analysis",
+      "signal processing",
+      "inverse problems",
+      "scientific computing"
+    ],
+    "publications": [
+      "Model-free selective inference under covariate shift via weighted conformal p-values (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Jeffrey Hancock",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/jeffrey-hancock",
+    "appointments": [
+      "Professor, Communication",
+      "Faculty Affiliate, Stanford HAI"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P006"
+    ],
+    "keywords": [
+      "computer-mediated communication",
+      "social media",
+      "misinformation",
+      "deception",
+      "AI-mediated communication",
+      "trust and safety"
+    ],
+    "publications": [
+      "Collaboration, crowdsourcing, and misinformation (2024)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "James Gross",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/james-gross",
+    "appointments": [
+      "Professor, Psychology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-HS-P026",
+      "USA-STANFORD-MEDPHD-022"
+    ],
+    "keywords": [
+      "emotion regulation",
+      "affective science",
+      "mental health",
+      "clinical psychology",
+      "neuroscience"
+    ],
+    "publications": [
+      "Emotion Regulation and Mental Disorders: Bridging Affective and Clinical Science (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Wah Chiu",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/wah-chiu",
+    "appointments": [
+      "Professor, Bioengineering",
+      "Professor, Microbiology and Immunology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-024"
+    ],
+    "keywords": [
+      "cryo-electron microscopy",
+      "structural biology",
+      "macromolecular structure",
+      "RNA structure",
+      "biomolecular imaging"
+    ],
+    "publications": [
+      "Complex water networks visualized by cryogenic electron microscopy of RNA (2025)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Lei Xing",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/lei-xing",
+    "appointments": [
+      "Professor of Medical Physics",
+      "Director, Medical Physics Division of Radiation Oncology"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-025"
+    ],
+    "keywords": [
+      "medical physics",
+      "artificial intelligence in medicine",
+      "medical imaging",
+      "radiation oncology",
+      "treatment planning",
+      "molecular imaging"
+    ],
+    "publications": [
+      "Neural Representation Learning for Compact and Efficient Modeling of Monte Carlo Phase Space Data (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  },
+  {
+    "name": "Michelle Mello",
+    "university": "Stanford University",
+    "profileUrl": "https://profiles.stanford.edu/michelle-mello",
+    "appointments": [
+      "Professor, Health Policy",
+      "Professor, Stanford Law School"
+    ],
+    "programmeIds": [
+      "USA-STANFORD-MEDPHD-027"
+    ],
+    "keywords": [
+      "health policy",
+      "public health law",
+      "biomedical research ethics",
+      "health AI regulation",
+      "medical liability",
+      "health information privacy"
+    ],
+    "publications": [
+      "Roles for AI in Implementation of Medicaid Work Requirements (2026)"
+    ],
+    "reviewed": "2026-09-28"
+  }
+]
