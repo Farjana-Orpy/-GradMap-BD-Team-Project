@@ -1,0 +1,59 @@
+{
+  "McMaster University": {
+    "archive": "McMaster_All_Research_Batch156.zip",
+    "member": "BATCH156_WEBSITE_PROGRAMMES_141.json",
+    "count": 141,
+    "input_sha256": "5824dc987bb38d04a5f3430de059ca3495536adf78410bdd6ed931280402cdb0",
+    "withRequirements": 141,
+    "withOfficialLinks": 141,
+    "withDatedMilestones": 0
+  },
+  "McGill University": {
+    "archive": "McGill_353_ALL_Collected_Research_Verification_and_Website_Data_2026-11-07.zip",
+    "member": "STUDENT_WEBSITE/McGill_353_Student_Facing_Programmes.json",
+    "count": 353,
+    "input_sha256": "8d43408ab257ebf35e91f14da28b8ab332585f524cb4e8b1f554e4a6cd4335f4",
+    "withRequirements": 353,
+    "withOfficialLinks": 353,
+    "withDatedMilestones": 178
+  },
+  "Simon Fraser University": {
+    "archive": "SFU_126_MENG_OFFICIAL_REQUIREMENTS_CORRECTED_2026-11-06.zip",
+    "member": "WEBSITE/all_programmes_126_corrected.json",
+    "count": 126,
+    "input_sha256": "b62c593afd592f6b450e5a77a847c7f29d42f5732888b005c5df35a124ff46c7",
+    "withRequirements": 126,
+    "withOfficialLinks": 126,
+    "withDatedMilestones": 72
+  },
+  "University of Toronto": {
+    "archive": "GradMap_BD_University_of_Toronto_COMPLETE_RESEARCH_ALL_VERIFICATION_THROUGH_v44_2026-11-06.zip",
+    "member": "CURRENT_DATA/WEBSITE_PROFILES_213_LATEST.json",
+    "count": 213,
+    "input_sha256": "b190fffd59bd0a1d7d3a30f498db12fb606cd0c25d45864b1c0e9ca23a5b891b",
+    "withRequirements": 213,
+    "withOfficialLinks": 213,
+    "withDatedMilestones": 70
+  },
+  "University of Waterloo": {
+    "archive": "Waterloo_GradMap_BD_COMPLETE_PORTABLE_COMPACT_2026-11-04.zip",
+    "member": "DATA/ALL_224_ROUTES_PORTABLE.json",
+    "count": 224,
+    "input_sha256": "e7d2ad4a9c2580a9d64733741f6779a9c19399f992f72559d4d5dafb4c2d85a6",
+    "withRequirements": 224,
+    "withOfficialLinks": 224,
+    "withDatedMilestones": 57
+  },
+  "totals": {
+    "records": 3064,
+    "universities": 15,
+    "withRequirements": 3064,
+    "withOfficialLinks": 3064,
+    "withDatedMilestones": 1185
+  },
+  "countries": {
+    "Germany": 624,
+    "USA": 1383,
+    "Canada": 1057
+  }
+}
