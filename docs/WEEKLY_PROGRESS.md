@@ -4,22 +4,21 @@
 
 ### Farjana Zaman Orpy — Frontend and matching
 - **Responsibility:** Student interface, academic-background programme matching, supervisor matching and related tests.
-- **Actual new contribution:** Added `tests/farjana_matching_boundaries.test.js` with four regression tests: degree/country filters, no inferred academic background, law programme exclusion and faculty university filtering.
-- **Verification:** Four additional tests passed locally against the original V4.6 package. All 18 original tests also passed locally; together that is 22 passing tests.
-- **Branch:** `farjana/student-features`; pull request #1.
-- **Next task:** Review the PR, validate a fresh complete checkout, and continue genuine frontend/matching improvements.
+- **Contribution:** Added `tests/farjana_matching_boundaries.test.js` with four boundary tests covering degree/country filters, no inferred academic background, law exclusion and faculty university filtering.
+- **Verification:** All 22 combined project tests passed locally on the V4.6 package.
+- **Evidence:** [PR #1 — merged](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/pull/1).
+- **Next:** Review any failures in automatic GitHub checks and plan a meaningful frontend improvement.
 
 ### Soni Rani Nath — Backend and data
-- **Responsibility:** `server.js`, university data, saved programmes, deadline tracking and integration testing.
-- **Current status:** `soni/backend-features` branch created. No Soni-authored code contribution recorded yet.
-- **Next task:** Accept the GitHub collaborator invitation and start a real backend change on her own GitHub account.
+- **Responsibility:** `server.js`, university data, saved programmes, deadline tracking and backend tests.
+- **Contribution:** Corrected the displayed Windows startup port in PR #2; added duplicate-save, invalid-ID and remove-save integration checks in `tests/integration.test.js`.
+- **Verification:** Soni's changes combined with Farjana's tests passed all 22 tests locally on the V4.6 package.
+- **Evidence:** [PR #2](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/pull/2) and [PR #3 — merged](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/pull/3).
+- **Next:** Review automatic GitHub test results and continue a real backend task.
 
-## Repository baseline status
-- The original V4.6 application source, matching code and tests were transferred directly to this temporary repository.
-- The original `data/programmes.json` was checksum verified and reconstructed on GitHub (SHA: `8d8a51c5f652e8e0d84111a6785eb752aee322a8`).
-- Some supplementary ZIP materials, notably `OPEN_PREVIEW.html`, the large UI Design PDF, and historical version reports, have not yet been transferred. Do not describe the GitHub checkout as a complete byte-for-byte ZIP copy until that is resolved.
-- The original personal `GradMap-BD` repository remains separate and unchanged.
-
-## Evidence
-- [Farjana's pull request #1](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/pull/1)
-- [Dataset verification workflow](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/actions/runs/42972403046)
+## Repository status
+- Core V4.6 application source and the `data/programmes.json` university dataset are present.
+- The dataset SHA is `8d8a51c5f652e8e0d84111a6785eb752aee322a8`.
+- Additional original ZIP supporting files have **not** all been uploaded. Do not describe this checkout as a complete 60/60 ZIP reproduction.
+- Automated CI: [GitHub Actions](https://github.com/Farjana-Orpy/-GradMap-BD-Team-Project/actions).
+- Personal `GradMap-BD` repository is separate and unchanged.
