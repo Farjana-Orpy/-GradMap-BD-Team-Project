@@ -1,0 +1,37 @@
+name: Assemble unchanged V4.6 programme dataset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/assemble-dataset.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Verify and assemble original programme JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(find data/.upload_parts -maxdepth 1 -type f -name 'programmes_*.txt' | wc -l)" -eq 22
+          cat data/.upload_parts/programmes_*.txt > data/programmes.json
+          actual="$(git hash-object data/programmes.json)"
+          expected="8d8a51c5f652e8e0d84111a6785eb752aee322a8"
+          if [ "$actual" != "$expected" ]; then
+            echo "Original file checksum mismatch: $actual"
+            exit 1
+          fi
+          rm -rf data/.upload_parts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/programmes.json data/.upload_parts
+          git commit -m "Restore checksum-verified original V4.6 programme dataset"
+          git push origin HEAD:main
