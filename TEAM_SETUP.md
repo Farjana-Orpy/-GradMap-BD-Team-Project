@@ -1,12 +1,15 @@
-# GradMap BD — Team Repository
+# GradMap BD — Two-Member Team Repository
 
-This private repository is for the two-member course teamwork workflow. The original personal GradMap-BD repository is separate.
+This is the **temporary private teamwork repository**. The personal `Farjana-Orpy/GradMap-BD` repository is separate and must not be modified as part of this coursework.
 
-**Baseline status:** The original V4.6 full website source has not yet been uploaded to this new repository. Copy the original V4.6 project files into the cloned working folder before merging or running the new matching tests.
+## Work division
+- **Farjana Zaman Orpy:** `public/`, `match_rules.js`, `faculty_match_rules.js`, matching and frontend tests; branch `farjana/student-features`.
+- **Soni Rani Nath:** `server.js`, `data/`, `tools/`, saved programmes, applications, deadlines and backend tests; branch `soni/backend-features`.
 
-- Farjana Zaman Orpy: frontend and programme/faculty matching, branch `farjana/student-features`.
-- Soni Rani Nath: backend, university data, accounts and tracking, branch `soni/backend-features`.
+Both branches are based on the same shared website. The source code and the programme dataset have been transferred, and automated `npm test` checks have been added.
 
-Both branches should contain the complete same V4.6 source after the baseline is uploaded. Use real individual commits and review pull requests before merging.
+## Baseline completeness
+The core V4.6 application and `data/programmes.json` are on `main`. Some original ZIP supporting files and documentation are still missing. This is **not yet a byte-for-byte copy of all 60 original ZIP files**.
 
-Never commit local account databases, `.env`, passwords, node_modules or logs.
+## Working rules
+Make changes on your own branch. Test each change, open a pull request, review before merging, then sync from `main`. A commit documents the real editor and the actual change. Do not commit account databases, `.env`, passwords, `node_modules/`, or logs.
