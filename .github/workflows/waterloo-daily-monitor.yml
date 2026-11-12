@@ -1,0 +1,37 @@
+
+name: Waterloo Daily Official Source Monitor
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get tested updater and baseline
+        uses: actions/checkout@v4
+        with:
+          ref: feature/automatic-updater
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check official Waterloo pages
+        working-directory: GradMap_BD_Updater_Pilot
+        run: node scripts/check_official_sources.mjs
+
+      - name: Save monitoring report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: waterloo-monitor-report
+          path: GradMap_BD_Updater_Pilot/output/
+          if-no-files-found: warn
+          retention-days: 30
