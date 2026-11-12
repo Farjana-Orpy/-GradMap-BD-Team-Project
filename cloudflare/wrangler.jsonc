@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gradmap-bd",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-11-07",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/account/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gradmap-bd-db",
+      "database_id": "93233a0d-a9d0-4b1e-a656-8712340d4142",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
