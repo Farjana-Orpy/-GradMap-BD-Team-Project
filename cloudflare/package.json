@@ -1,0 +1,16 @@
+{
+  "name": "gradmap-bd-cloudflare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GradMap BD Cloudflare Workers and D1 deployment package",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create gradmap-bd-db",
+    "db:migrate:local": "wrangler d1 migrations apply gradmap-bd-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply gradmap-bd-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.34.0"
+  }
+}
