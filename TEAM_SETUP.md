@@ -1,15 +1,21 @@
-# GradMap BD — Two-Member Team Repository
+# GradMap BD — Two-member team repository
 
-This is the **temporary private teamwork repository**. The personal `Farjana-Orpy/GradMap-BD` repository is separate and must not be modified as part of this coursework.
+This private coursework repository is separate from `Farjana-Orpy/GradMap-BD`, the production repository.
 
-## Work division
-- **Farjana Zaman Orpy:** `public/`, `match_rules.js`, `faculty_match_rules.js`, matching and frontend tests; branch `farjana/student-features`.
-- **Soni Rani Nath:** `server.js`, `data/`, `tools/`, saved programmes, applications, deadlines and backend tests; branch `soni/backend-features`.
+## Team responsibilities (proposal Section 11)
+- **Farjana Zaman Orpy:** student profile, smart question flow, Master's/PhD guidance, readiness/gap assessment and requirement discovery. Branch: `farjana/student-features`.
+- **Soni Rani Nath:** programme/faculty data, eligibility, programme matching, supervisor matching, source and evidence verification. Branch: `soni/backend-features` (existing branch name).
+- **Both:** common integration, testing, research evaluation, report and presentation, plus cross-module roadmap and application tracking.
 
-Both branches are based on the same shared website. The source code and the programme dataset have been transferred, and automated `npm test` checks have been added.
+See [detailed module-to-code ownership](docs/TEAM_MODULE_OWNERSHIP.md).
 
-## Baseline completeness
-The core V4.6 application and `data/programmes.json` are on `main`. Some original ZIP supporting files and documentation are still missing. This is **not yet a byte-for-byte copy of all 60 original ZIP files**.
+## Branch workflow
+- `main` is the integrated shared project.
+- `gradmap-updates` is reserved for the consolidated synchronization of the latest private project.
+- Each member works on their own branch and opens focused pull requests against main. Use the actual editor's identity, never invent contribution history. Shared files remain on both branches so the website is runnable.
+
+## Baseline status
+The earlier V4.6 core and programme dataset are on main. The later complete production snapshot has been prepared and tested but its full upload is still pending; do not claim that the shared repo is already synchronized.
 
 ## Working rules
-Make changes on your own branch. Test each change, open a pull request, review before merging, then sync from `main`. A commit documents the real editor and the actual change. Do not commit account databases, `.env`, passwords, `node_modules/`, or logs.
+Test each actual change, review before merging and sync member branches from main. Keep credentials, account databases, .env, passwords, node_modules and logs outside Git.
