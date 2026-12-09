@@ -1,0 +1,17 @@
+name: Validate collected graduate data
+on:
+  push:
+    branches: [gradmap-updates]
+    paths: ['data-collection/**', '.github/workflows/validate-collected-data.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify data archive checksums and catalogue integrity
+        run: python3 data-collection/verify.py

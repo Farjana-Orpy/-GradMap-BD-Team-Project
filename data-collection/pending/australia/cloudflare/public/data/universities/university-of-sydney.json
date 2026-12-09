@@ -1,0 +1,229 @@
+[
+  {
+    "id": "AU-SYD-MACOMPSC-01",
+    "university": "University of Sydney",
+    "name": "Master of Computer Science",
+    "degree": "Master's",
+    "degreeLabel": "Master of Computer Science",
+    "school": "Faculty of Engineering — School of Computer Science",
+    "sections": [
+      {
+        "title": "Academic entry requirements — 2027",
+        "text": "The standard entry stream normally requires a bachelor's degree or higher award in any discipline with a minimum average of 65, or a faculty-assessed equivalent qualification. Selection is based on merit.",
+        "source_urls": [
+          "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "Meet the course's English proficiency requirement through accepted test results or qualifying prior study.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+        ]
+      },
+      {
+        "title": "International application documents",
+        "text": "Apply from the course page with academic certificates and transcripts, English evidence and identification. Non-English documents require an accepted English translation.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html",
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+    ],
+    "country": "Australia",
+    "reviewed": "2026-12-06",
+    "deadlines": [],
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "admissionNote": "",
+    "subjects": [
+      "Computer Science"
+    ]
+  },
+  {
+    "id": "AU-SYD-MADATASC-02",
+    "university": "University of Sydney",
+    "name": "Master of Data Science",
+    "degree": "Master's",
+    "degreeLabel": "Master of Data Science",
+    "school": "Faculty of Engineering — School of Computer Science",
+    "sections": [
+      {
+        "title": "Academic entry requirements — 2027",
+        "text": "Applicants normally need an AQF level 7 or higher degree in a cognate discipline with a credit average. Cognate study must include Computer Science or Data Science at a volume equivalent to a major.\nAlternative entry is through the embedded Graduate Diploma or Graduate Certificate with a credit average, subject to the handbook's equivalence provisions.",
+        "source_urls": [
+          "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/data-science/course-resolutions.html"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "Meet the course's English proficiency requirement through accepted test results or qualifying prior study.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+        ]
+      },
+      {
+        "title": "International application documents",
+        "text": "Apply from the course page with academic certificates and transcripts, English evidence and identification. Non-English documents require an accepted English translation.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.sydney.edu.au/courses/courses/pc/master-of-data-science0.html",
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/data-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+    ],
+    "country": "Australia",
+    "reviewed": "2026-12-06",
+    "deadlines": [],
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "admissionNote": "",
+    "subjects": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": "AU-SYD-MAPUHEAL-07",
+    "university": "University of Sydney",
+    "name": "Master of Public Health",
+    "degree": "Master's",
+    "degreeLabel": "MPH",
+    "school": "Faculty of Medicine and Health",
+    "sections": [
+      {
+        "title": "Academic entry requirements — 2027",
+        "text": "Entry normally requires a bachelor's degree in one of the handbook's listed disciplines, or an equivalent qualification. The list spans health, science, social sciences, engineering, law, business and other named fields.\nApplicants may instead complete the embedded Graduate Diploma with a credit average in its core units. The faculty can consider exceptional applicants on their qualifications and experience.",
+        "source_urls": [
+          "https://www.sydney.edu.au/handbooks/2027/medicine-health/postgraduate/coursework/public-health/course-resolutions.html"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "Meet the course's English proficiency requirement through accepted test results or qualifying prior study.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+        ]
+      },
+      {
+        "title": "International application documents",
+        "text": "Apply from the course page with academic certificates and transcripts, English evidence and identification. Non-English documents require an accepted English translation.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.sydney.edu.au/courses/courses/pc/master-of-public-health0.html",
+      "https://www.sydney.edu.au/handbooks/2027/medicine-health/postgraduate/coursework/public-health/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+    ],
+    "country": "Australia",
+    "reviewed": "2026-12-06",
+    "deadlines": [],
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "admissionNote": "",
+    "subjects": [
+      "Public Health"
+    ]
+  },
+  {
+    "id": "AU-SYD-MPHIL-ENGINEERING",
+    "university": "University of Sydney",
+    "name": "Master of Philosophy (Engineering)",
+    "degree": "Master's",
+    "degreeLabel": "MPhil",
+    "school": "Faculty of Engineering",
+    "sections": [
+      {
+        "title": "Academic entry requirements — 2027",
+        "text": "The 2027 faculty handbook lists a University of Sydney Engineering bachelor's degree with first- or second-class honours-equivalent grades, or a Sydney Engineering coursework master's. Other qualifications require assessment as equivalent by the faculty. The course page describes relevant honours study or a coursework master's containing independent research.",
+        "source_urls": [
+          "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html",
+          "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/research/m-philosophy.html"
+        ]
+      },
+      {
+        "title": "Research proposal, supervision and application documents",
+        "text": "Use the faculty's preliminary application process before a formal application. Prospective supervisors may request transcripts, a CV and a statement of research interests.\nA formal research application requires a research proposal, evidence of supervisor agreement, two referee reports and academic documents.",
+        "source_urls": [
+          "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html",
+          "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "Meet the course's English proficiency requirement through accepted test results or qualifying prior study.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html",
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/research/m-philosophy.html"
+    ],
+    "country": "Australia",
+    "reviewed": "2026-12-06",
+    "deadlines": [],
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "admissionNote": "",
+    "subjects": [
+      "Engineering and Computer Science"
+    ]
+  },
+  {
+    "id": "AU-SYD-PHD-ENGINEERING",
+    "university": "University of Sydney",
+    "name": "Doctor of Philosophy (Engineering)",
+    "degree": "PhD",
+    "degreeLabel": "PhD",
+    "school": "Faculty of Engineering",
+    "sections": [
+      {
+        "title": "Academic entry requirements",
+        "text": "Applicants need a qualification related to the proposed research: first-class honours, a master's by research, or a coursework master's with independent research and at least a distinction overall average. An equivalent qualification demonstrating research capability may also be considered.",
+        "source_urls": [
+          "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html"
+        ]
+      },
+      {
+        "title": "Research proposal, supervision and application documents",
+        "text": "Secure a suitable supervisor and develop the proposed research before applying. The faculty's course application process and any additional requirements must be followed.\nThe research application guide requests a proposal, evidence of supervisor agreement, two referee reports, academic transcripts, a CV and English evidence.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html",
+          "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "Meet the course's English proficiency requirement through accepted test results or qualifying prior study.",
+        "source_urls": [
+          "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+    ],
+    "country": "Australia",
+    "reviewed": "2026-12-06",
+    "deadlines": [],
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "admissionNote": "",
+    "subjects": [
+      "Engineering and Computer Science"
+    ]
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "id": "AU-MONASH-C6001",
+    "name": "Master of Information Technology",
+    "degree": "Master's",
+    "degreeLabel": "Master of Information Technology",
+    "school": "Faculty of Information Technology",
+    "university": "Monash University",
+    "country": "Australia",
+    "sections": [
+      {
+        "title": "Academic requirements",
+        "text": "The two-year entry point requires an Australian bachelor's degree or equivalent in any discipline with at least a 60% average. The 1.5-year route requires a relevant IT-related degree or major with the same minimum average and prior study in Java and Python programming, algorithms, computer architecture, operating systems, networks and databases.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "The course specifies English Level A: IELTS Academic 6.5 overall, with at least 6.0 in each component. The official page lists accepted alternatives.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true",
+          "https://www.monash.edu/admissions/entry-requirements/english-language"
+        ]
+      },
+      {
+        "title": "Study format",
+        "text": "This Australian course is taught at Clayton, full time, with February and July entry. Duration is 1.5 or two years according to prior qualifications.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true"
+        ]
+      },
+      {
+        "title": "How to apply",
+        "text": "Apply to Monash using course code C6001 and follow the international graduate coursework application instructions.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true",
+          "https://www.monash.edu/admissions/apply/international-pg"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true",
+      "https://www.monash.edu/admissions/entry-requirements/english-language",
+      "https://www.monash.edu/admissions/apply/international-pg"
+    ],
+    "deadlines": [],
+    "admissionNote": "",
+    "reviewed": "2026-12-06",
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "subjects": [
+      "Information Technology"
+    ]
+  },
+  {
+    "id": "AU-MONASH-C6004",
+    "name": "Master of Data Science",
+    "degree": "Master's",
+    "degreeLabel": "Master of Data Science",
+    "school": "Faculty of Information Technology",
+    "university": "Monash University",
+    "country": "Australia",
+    "sections": [
+      {
+        "title": "Academic requirements",
+        "text": "The two-year route requires a bachelor's degree equivalent to an Australian degree, in any discipline, with at least a 60% average. The 1.5-year route requires the same minimum average and a relevant IT qualification or an IT major within business, engineering or science. Prior subjects must cover Python, databases, algorithms, computer architecture, operating systems, networks, calculus, linear algebra, probability and statistics.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "The course specifies English Level A: IELTS Academic 6.5 overall and at least 6.0 in each component. Accepted alternative tests are listed on the official page.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+          "https://www.monash.edu/admissions/entry-requirements/english-language"
+        ]
+      },
+      {
+        "title": "Study format",
+        "text": "This record covers the Clayton campus in Australia, full time, with February and July entry. The official course page also lists a separate Malaysia location.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+        ]
+      },
+      {
+        "title": "How to apply",
+        "text": "Apply using course code C6004 and select the Australian campus. Follow Monash's international graduate coursework application instructions.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+          "https://www.monash.edu/admissions/apply/international-pg"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+      "https://www.monash.edu/admissions/entry-requirements/english-language",
+      "https://www.monash.edu/admissions/apply/international-pg"
+    ],
+    "deadlines": [],
+    "admissionNote": "",
+    "reviewed": "2026-12-06",
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "subjects": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": "AU-MONASH-M6024",
+    "name": "Master of Public Health",
+    "degree": "Master's",
+    "degreeLabel": "Master of Public Health",
+    "school": "School of Public Health and Preventive Medicine",
+    "university": "Monash University",
+    "country": "Australia",
+    "sections": [
+      {
+        "title": "Academic requirements",
+        "text": "Standard two-year entry requires an Australian bachelor's degree or equivalent with a WAM of at least 60%. The 1.5-year pathways include specified relevant honours or medical qualifications, eligible Monash health degrees, or a relevant bachelor's degree with two years of relevant work experience, with the stated 60% minimum. One-year entry requires the additional advanced-qualification or specialist-medical-training and experience conditions on the official page. Monash assesses which entry point applies.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "English Level A applies: IELTS Academic 6.5 overall, with at least 6.0 in each component, or an accepted alternative listed by Monash.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true",
+          "https://www.monash.edu/admissions/entry-requirements/english-language"
+        ]
+      },
+      {
+        "title": "Study format",
+        "text": "International students can take this course only in its on-campus mode at Alfred Hospital in Melbourne, combining online learning with scheduled face-to-face teaching. Course length and attendance options depend on prior qualifications and the selected specialisation.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true",
+          "https://www.monash.edu/students/handbooks/maps/2027/map-m6024.pdf"
+        ]
+      },
+      {
+        "title": "How to apply",
+        "text": "Apply using course code M6024 and follow Monash's international graduate coursework instructions. Check the current handbook for specialisation-specific entry options.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true",
+          "https://www.monash.edu/admissions/apply/international-pg",
+          "https://www.monash.edu/students/handbooks/maps/2027/map-m6024.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.monash.edu/study/courses/find-a-course/public-health-m6024?international=true",
+      "https://www.monash.edu/admissions/entry-requirements/english-language",
+      "https://www.monash.edu/admissions/apply/international-pg",
+      "https://www.monash.edu/students/handbooks/maps/2027/map-m6024.pdf"
+    ],
+    "deadlines": [],
+    "admissionNote": "",
+    "reviewed": "2026-12-06",
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "subjects": [
+      "Public Health"
+    ]
+  },
+  {
+    "id": "AU-MONASH-3337",
+    "name": "Master of Philosophy (Information Technology)",
+    "degree": "Master's",
+    "degreeLabel": "Master of Philosophy",
+    "school": "Faculty of Information Technology",
+    "university": "Monash University",
+    "country": "Australia",
+    "sections": [
+      {
+        "title": "Academic requirements",
+        "text": "Standard admission requires a relevant four-year bachelor's degree containing research, with an honours-equivalent result of at least second-class division B (65 or above), or a relevant master's degree with research equivalent to at least one-quarter of a full-time year and the same grade standard. The Graduate Research Committee may recognise equivalent qualifications and professional experience.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply/admission-criteria"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "For Information Technology research degrees, IELTS Academic requires 6.5 overall and at least 6.0 in each component. Tests must be taken at an official test centre and remain valid at commencement; other accepted evidence is detailed in the research policy.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission"
+        ]
+      },
+      {
+        "title": "Research proposal and supervision",
+        "text": "Identify a project or research area and a potential supervisor before applying; the faculty recommends contacting them to discuss fit. Submit a research proposal, Applicant Summary, CV and evidence of research experience. Admission is assessed against research fit and supervisory capacity.",
+        "source_urls": [
+          "https://www.monash.edu/it/research/graduate-research/apply"
+        ]
+      },
+      {
+        "title": "Application documents",
+        "text": "Apply through the university's My.App process. The central checklist covers academic records, identity and English evidence, a research proposal, academic CV and at least two referees.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply"
+        ]
+      },
+      {
+        "title": "Study format",
+        "text": "This record covers the Australian IT research route at Clayton or Caulfield in Melbourne. The course lists two years full time.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-3337?international=true",
+          "https://www.monash.edu/it/research/graduate-research/graduate-research-programs"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.monash.edu/study/courses/find-a-course/information-technology-3337?international=true",
+      "https://www.monash.edu/graduate-research/study/apply/admission-criteria",
+      "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission",
+      "https://www.monash.edu/it/research/graduate-research/apply",
+      "https://www.monash.edu/graduate-research/study/apply",
+      "https://www.monash.edu/it/research/graduate-research/graduate-research-programs"
+    ],
+    "deadlines": [],
+    "admissionNote": "",
+    "reviewed": "2026-12-06",
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "subjects": [
+      "Information Technology"
+    ]
+  },
+  {
+    "id": "AU-MONASH-0190",
+    "name": "Doctor of Philosophy (Information Technology)",
+    "degree": "PhD",
+    "degreeLabel": "Doctor of Philosophy",
+    "school": "Faculty of Information Technology",
+    "university": "Monash University",
+    "country": "Australia",
+    "sections": [
+      {
+        "title": "Academic requirements",
+        "text": "Standard admission requires a relevant four-year bachelor's degree containing research, with an honours-equivalent result of at least second-class division A, or a relevant master's degree with research equivalent to at least one-quarter of a full-time year and the same grade standard. Equivalent qualifications and professional experience may be accepted by the Graduate Research Committee.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply/admission-criteria"
+        ]
+      },
+      {
+        "title": "English language requirements",
+        "text": "For Information Technology research degrees, IELTS Academic requires 6.5 overall and at least 6.0 in each component. Tests must be taken at an official test centre and remain valid at commencement; other accepted evidence is detailed in the research policy.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission"
+        ]
+      },
+      {
+        "title": "Research proposal and supervision",
+        "text": "Identify a project or research area and a potential supervisor before applying; the faculty recommends contacting them to discuss fit. Submit a research proposal, Applicant Summary, CV and evidence of research experience. Admission is assessed against research fit and supervisory capacity.",
+        "source_urls": [
+          "https://www.monash.edu/it/research/graduate-research/apply"
+        ]
+      },
+      {
+        "title": "Application documents",
+        "text": "Apply through the university's My.App process. The central checklist covers academic records, identity and English evidence, a research proposal, academic CV and at least two referees.",
+        "source_urls": [
+          "https://www.monash.edu/graduate-research/study/apply"
+        ]
+      },
+      {
+        "title": "Study format",
+        "text": "This record covers the Australian IT research route at Clayton or Caulfield in Melbourne. The course lists three to four years full time.",
+        "source_urls": [
+          "https://www.monash.edu/study/courses/find-a-course/information-technology-0190?international=true",
+          "https://www.monash.edu/it/research/graduate-research/graduate-research-programs"
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.monash.edu/study/courses/find-a-course/information-technology-0190?international=true",
+      "https://www.monash.edu/graduate-research/study/apply/admission-criteria",
+      "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission",
+      "https://www.monash.edu/it/research/graduate-research/apply",
+      "https://www.monash.edu/graduate-research/study/apply",
+      "https://www.monash.edu/it/research/graduate-research/graduate-research-programs"
+    ],
+    "deadlines": [],
+    "admissionNote": "",
+    "reviewed": "2026-12-06",
+    "dataOrigin": "Official university pages reviewed for the initial Australia catalogue, 6 December 2026",
+    "subjects": [
+      "Information Technology"
+    ]
+  }
+]

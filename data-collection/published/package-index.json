@@ -1,0 +1,408 @@
+{
+  "source_commit": "dedce85f61a6c4ea7770cb80b0ab8423fe67425e",
+  "snapshot": "2026-12-02",
+  "packages": [
+    {
+      "archive": "columbia-university.tar.gz",
+      "sha256": "e61531261ec72fa9e858e9f0619ac3ef0fdccf3eb769578bbaea35ab7b419d60",
+      "university": "Columbia University",
+      "country": "USA",
+      "records": 539,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/columbia-university.json",
+          "sha256": "72f805f8adcc11c9ad618b70520db93763cf5f6c145e7a3ae9e9dd7165812cba"
+        },
+        {
+          "path": "cloudflare/public/data/index/columbia-university.json",
+          "sha256": "bb7b1316ee4e3ef7882d23dc2f675551be98f683508f2b2bebf3aef0bbbabe18"
+        }
+      ],
+      "previous_records": 539
+    },
+    {
+      "archive": "cornell-university.tar.gz",
+      "sha256": "b029c93fde6bd884b2bcaf042df6f938f7e84f9a7a9be28a3022cdd5621f30f9",
+      "university": "Cornell University",
+      "country": "USA",
+      "records": 214,
+      "status": "existing — unchanged",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/cornell-university.json",
+          "sha256": "5a28b76d883aa9e2384e5f316d4b15493c55b50528ddb6e5fad888acb7c64c89"
+        },
+        {
+          "path": "cloudflare/public/data/index/cornell-university.json",
+          "sha256": "7cb230f319b9febe92c71341f4c04ac516364eea9ae150876330c2bf5dd7f0b0"
+        }
+      ],
+      "previous_records": 214
+    },
+    {
+      "archive": "harvard-university.tar.gz",
+      "sha256": "7a1e516e73095a111a607e8693009bdda2ef74b77b4b77f95a33d9910ce774d6",
+      "university": "Harvard University",
+      "country": "USA",
+      "records": 173,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/harvard-university.json",
+          "sha256": "4260bc01dca5440fa3821be05fcd9d5c67f5f526694bee34d311b67af20dcd11"
+        },
+        {
+          "path": "cloudflare/public/data/index/harvard-university.json",
+          "sha256": "d57b4ea5b3aa2e872ce1f89d20c74b70881d769ba4bccf34d41d92741d197489"
+        }
+      ],
+      "previous_records": 172
+    },
+    {
+      "archive": "imperial-college-london.tar.gz",
+      "sha256": "1b199c862ff3efbd8b4a93e355cf206701ba62518d646a9aab6da782eecd78bf",
+      "university": "Imperial College London",
+      "country": "UK",
+      "records": 190,
+      "status": "new — added",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/imperial-college-london.json",
+          "sha256": "dd46117374c618e9bee3b3854ecda76d07f4458363437a915d5f03432bcd7bb6"
+        },
+        {
+          "path": "cloudflare/public/data/index/imperial-college-london.json",
+          "sha256": "d50e6c5f60b61498f6cc7a5196a7a0f2fed31daad0d6a3b7da4f0d1867287f71"
+        }
+      ],
+      "previous_records": 0
+    },
+    {
+      "archive": "king-s-college-london.tar.gz",
+      "sha256": "a33e9d04a5918ef813e52514fb5f8ce7c5fdf5ac27b756e441dc2bdf91f2ee99",
+      "university": "King's College London",
+      "country": "UK",
+      "records": 292,
+      "status": "new — added",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/king-s-college-london.json",
+          "sha256": "2527de58f0d7d30c3072241a625afd54fbe065c706a627825a26c640073483bb"
+        },
+        {
+          "path": "cloudflare/public/data/index/king-s-college-london.json",
+          "sha256": "2d348656b148a1da061030d2bb1edaf64fcae38c3459462f6792f605f7c0b180"
+        }
+      ],
+      "previous_records": 0
+    },
+    {
+      "archive": "mcgill-university.tar.gz",
+      "sha256": "1c4bd2fb303e389cffb1afd0a6945fdbe40498aedaa89ff63a9d0278018de869",
+      "university": "McGill University",
+      "country": "Canada",
+      "records": 353,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/mcgill-university.json",
+          "sha256": "f843bbe8e5d88c80fa2215a702a989c23241376909fbe4b169f45d19675795ae"
+        },
+        {
+          "path": "cloudflare/public/data/index/mcgill-university.json",
+          "sha256": "d1c8837f4539adf5b0a61e64c7891ac0015417637f192c5cf27c4b9a51dd12ca"
+        }
+      ],
+      "previous_records": 353
+    },
+    {
+      "archive": "mcmaster-university.tar.gz",
+      "sha256": "7d8af9d4a6837cdd6c5be6f965a043f8214e33f314db9d4ff7b3a18a442cb57a",
+      "university": "McMaster University",
+      "country": "Canada",
+      "records": 141,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/mcmaster-university.json",
+          "sha256": "de32fa4a108aa24dd5eabf04ab91b28cfdfd272997131159ea552f23c7a90d4c"
+        },
+        {
+          "path": "cloudflare/public/data/index/mcmaster-university.json",
+          "sha256": "50d9a79bff23477a070e9dff50b2826fbd7efe2001b8d269d4346f28b9956939"
+        }
+      ],
+      "previous_records": 141
+    },
+    {
+      "archive": "rwth-aachen-university.tar.gz",
+      "sha256": "9f8417112a80697d8ccd8819bbd21a12e2ba3c6d728396e0a89cea93ab4144bd",
+      "university": "RWTH Aachen University",
+      "country": "Germany",
+      "records": 99,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/rwth-aachen-university.json",
+          "sha256": "5fddc15b23e7843b4beb40f083af83f504a6b493e2db0de799847fd451f6424c"
+        },
+        {
+          "path": "cloudflare/public/data/index/rwth-aachen-university.json",
+          "sha256": "130076d0e54668c4baed5b99bebab0730574fd714322f098df1294d925e4bdba"
+        }
+      ],
+      "previous_records": 99
+    },
+    {
+      "archive": "simon-fraser-university.tar.gz",
+      "sha256": "a29cb090872683b671df6f7b536fcfa8d13a84d8abd6549ee09d8ce6320965cd",
+      "university": "Simon Fraser University",
+      "country": "Canada",
+      "records": 125,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/simon-fraser-university.json",
+          "sha256": "6ac5421e24ed4410826870e243289a59b3bd45a2fa04c7c7c63763f22af0a6ac"
+        },
+        {
+          "path": "cloudflare/public/data/index/simon-fraser-university.json",
+          "sha256": "b89bada7d31c1d2c9a97181c15e9d193c4a11421f4b0bbc29994a596b9859035"
+        }
+      ],
+      "previous_records": 126
+    },
+    {
+      "archive": "stanford-university.tar.gz",
+      "sha256": "168cbc151b752f317eb7abde7e281fd00082e2885f4e73cb88d8fbc1d882ca8b",
+      "university": "Stanford University",
+      "country": "USA",
+      "records": 157,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/stanford-university.json",
+          "sha256": "c8173129d5c9dc0e008a0d737b94ceedcd65d396ac8e91c2a543487b8fb71fdd"
+        },
+        {
+          "path": "cloudflare/public/data/index/stanford-university.json",
+          "sha256": "7a800762fccba7005617a6ab6062b87ccec90726c3a3974c11648f7e31f6f098"
+        }
+      ],
+      "previous_records": 156
+    },
+    {
+      "archive": "the-university-of-texas-at-austin.tar.gz",
+      "sha256": "be14b89bdd89e87c435199f5184204a268dd1f0bedc33da45ec6c2188c89237b",
+      "university": "The University of Texas at Austin",
+      "country": "USA",
+      "records": 303,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/the-university-of-texas-at-austin.json",
+          "sha256": "811ffd7388e771873782f6aa0cdb8d8a37eb2a0b07b4d94042cb803758f81712"
+        },
+        {
+          "path": "cloudflare/public/data/index/the-university-of-texas-at-austin.json",
+          "sha256": "dba6d679c1b96c85d296fb1480b57a4f7afd52ee83ca6c1d8517d0f43c6a8844"
+        }
+      ],
+      "previous_records": 302
+    },
+    {
+      "archive": "tu-dresden.tar.gz",
+      "sha256": "c4140e0e5b192107e7f26f9766dcf3f2fb60dade49b43a9a469d6c0bbe2b1206",
+      "university": "TU Dresden",
+      "country": "Germany",
+      "records": 97,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/tu-dresden.json",
+          "sha256": "bb29f504b05d316f23ba3271e4e180f77b25754a1a21a1f4d514bc7d7c293ac4"
+        },
+        {
+          "path": "cloudflare/public/data/index/tu-dresden.json",
+          "sha256": "4d7f5bab03378a6a33411ad22514fe77c5d14eac4bb92b957fc1eafb3c9e4614"
+        }
+      ],
+      "previous_records": 97
+    },
+    {
+      "archive": "university-of-bonn.tar.gz",
+      "sha256": "e19a9e02a0c0a6d132d1c51ca49ef7b7baa6b5907a0d77e0a4a5e5de13368a8c",
+      "university": "University of Bonn",
+      "country": "Germany",
+      "records": 151,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-bonn.json",
+          "sha256": "e6ae500dcb81b68a78dd00bd6d3242a14646f621ef982e0c9a59f5b007af0335"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-bonn.json",
+          "sha256": "e406fc468006e94d0e509043a3dd9c4fdfcf73c08fd2021bcc861aefe061bbb1"
+        }
+      ],
+      "previous_records": 151
+    },
+    {
+      "archive": "university-of-cambridge.tar.gz",
+      "sha256": "d6862eb2527c92f74fa952e493cebf8cd8779e9ae26ba211ce3fb4311e4185b8",
+      "university": "University of Cambridge",
+      "country": "UK",
+      "records": 339,
+      "status": "new — added",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-cambridge.json",
+          "sha256": "ee87f5ebbd46c2dfd50132a5f3db94d19b50562dbd71abe32d737350f547ac59"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-cambridge.json",
+          "sha256": "1d153689049c386ef114fc090df8d390f8131bf16901944b65d02a9328e04941"
+        }
+      ],
+      "previous_records": 0
+    },
+    {
+      "archive": "university-of-edinburgh.tar.gz",
+      "sha256": "08312e05db4c33d1dc6dfc6b8f409313208f8d9cbc7b877a778b8d8af121ef2f",
+      "university": "University of Edinburgh",
+      "country": "UK",
+      "records": 438,
+      "status": "new — added",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-edinburgh.json",
+          "sha256": "cada6ed3f79c1848e72a608f7cbffcf5c0d7cf19349dc7d7aecdbc330f419a56"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-edinburgh.json",
+          "sha256": "95ca56ea4efaa1109b67215dd812b83aea03cfaa3a885a897ab3bdcddb7bda70"
+        }
+      ],
+      "previous_records": 0
+    },
+    {
+      "archive": "university-of-gottingen.tar.gz",
+      "sha256": "23aafdb0012b3b5c53b9371d4f6ffa5a5517bb8c9afd6d0e1863272fc2b902b7",
+      "university": "University of Göttingen",
+      "country": "Germany",
+      "records": 143,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-gottingen.json",
+          "sha256": "f264e49d91067230a01e84de50763e8d30d88d786d1af33f1d246accd0432732"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-gottingen.json",
+          "sha256": "bfb1462556a3da0ccae53f064e1198476003d218850f8b44bd02660d4b390113"
+        }
+      ],
+      "previous_records": 143
+    },
+    {
+      "archive": "university-of-hamburg.tar.gz",
+      "sha256": "94b0c035f64835fd314f7bb00ab040a3ae5066bec8647eb45c30b5d8adf7e35c",
+      "university": "University of Hamburg",
+      "country": "Germany",
+      "records": 134,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-hamburg.json",
+          "sha256": "07471fbf3712152084ae9297e4a4900574246c74bf130614be72604e0bef8940"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-hamburg.json",
+          "sha256": "9ec6ee57bd51bf73b21ca09f16e43e680b8002e28e73b7aaf445c0c0314a8467"
+        }
+      ],
+      "previous_records": 134
+    },
+    {
+      "archive": "university-of-oxford.tar.gz",
+      "sha256": "ab51d5f98e89019a0d0ab0e1fa25407d2dfa79876453a9ce5c5b2aac557d4d6e",
+      "university": "University of Oxford",
+      "country": "UK",
+      "records": 349,
+      "status": "new — added",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-oxford.json",
+          "sha256": "71bc639e80e0e1f0c69837c818a26dc1f804e855da2863bc2d0f19a65468b9c6"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-oxford.json",
+          "sha256": "7cf92326388de22567577b0394167c629b091f48fdbe7db40376d82e566ffc96"
+        }
+      ],
+      "previous_records": 0
+    },
+    {
+      "archive": "university-of-toronto.tar.gz",
+      "sha256": "349cab9c69a6cc6d0f8ef15d5ca0d62ecd3ffb459cc7fd4f79d481ea33b8a3ac",
+      "university": "University of Toronto",
+      "country": "Canada",
+      "records": 213,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-toronto.json",
+          "sha256": "88a9ba66b875bd9793ac7d16fe599d77c9983ec4ce6389264d6ae61c3cb3f561"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-toronto.json",
+          "sha256": "d57a0c5b3c0a81ede62379a4eaf128643c7ef9e718010b39777a7d6896e8e5f2"
+        }
+      ],
+      "previous_records": 213
+    },
+    {
+      "archive": "university-of-waterloo.tar.gz",
+      "sha256": "2c71a5999b92177826ec9a68132c7e35004427cba15ccc6aa314a03efd7b248c",
+      "university": "University of Waterloo",
+      "country": "Canada",
+      "records": 224,
+      "status": "existing — updated",
+      "files": [
+        {
+          "path": "cloudflare/public/data/universities/university-of-waterloo.json",
+          "sha256": "f34b2184cbbe93a05fbaae77dd39439cfd1be2a016dbc7784cde8ad6d1a11c06"
+        },
+        {
+          "path": "cloudflare/public/data/index/university-of-waterloo.json",
+          "sha256": "1a1259931a3071b18159c1c78acbaea0ab3ffeaa3568745d5f60ccd15bac9b87"
+        }
+      ],
+      "previous_records": 224
+    },
+    {
+      "archive": "catalogue-metadata.tar.gz",
+      "sha256": "7aac42740bebbecfe5111c2409654dec144e3f60210fedbdc39b8b6bb432f884",
+      "files": [
+        {
+          "path": "cloudflare/public/data/faculty_profiles.json",
+          "sha256": "96252ba109d08db26186eaeb2014aaeade38998b2fbb2c708b8f074c55144b80"
+        },
+        {
+          "path": "data/faculty_profiles.json",
+          "sha256": "96252ba109d08db26186eaeb2014aaeade38998b2fbb2c708b8f074c55144b80"
+        },
+        {
+          "path": "cloudflare/public/data/id_lookup.json",
+          "sha256": "018b33c441885f7afb6eb029fa1393f3af04c4e63b4f6e5f61577943ddb1c3d5"
+        },
+        {
+          "path": "cloudflare/public/data/manifest.json",
+          "sha256": "6f5f2811ac121739c8df649fdd4c6e6e78d9f0be80e7a69543afe42cfc99b6ee"
+        }
+      ]
+    }
+  ]
+}
